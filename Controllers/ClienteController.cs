@@ -48,7 +48,7 @@ public class ClienteController : Controller
     // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
     [HttpPost]
     [ValidateAntiForgeryToken]
-    public async Task<IActionResult> Create([Bind("id,Nombres,Apellidos,Direccion,Telefono,Correo")] ClienteModel clientemodel)
+    public async Task<IActionResult> Create([Bind("id,Nombres,Apellidos,Direccion,Telefono,Correo,FechaNacimiento,Genero,DocumentoIdentidad,FechaRegistro")] ClienteModel clientemodel)
     {
         if (ModelState.IsValid)
         {
@@ -80,7 +80,7 @@ public class ClienteController : Controller
     // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
     [HttpPost]
     [ValidateAntiForgeryToken]
-    public async Task<IActionResult> Edit(int? id, [Bind("id,Nombres,Apellidos,Direccion,Telefono,Correo")] ClienteModel clientemodel)
+    public async Task<IActionResult> Edit(int? id, [Bind("id,Nombres,Apellidos,Direccion,Telefono,Correo,FechaNacimiento,Genero,DocumentoIdentidad,FechaRegistro")] ClienteModel clientemodel)
     {
         if (id != clientemodel.id)
         {
